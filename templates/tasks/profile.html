@@ -1,0 +1,26 @@
+{% extends "tasks/base.html" %}
+{% load static %}
+
+{% block title %}
+Профіль
+{% endblock %}
+
+{% block extra_head %}
+
+<link rel="stylesheet" href="{% static 'tasks/css/profile.css' %}">
+
+{% endblock %}
+
+{% block content %}
+
+<h1>Мій профіль</h1>
+
+<button onclick="sayHello()">Click me</button>
+
+{% endblock %}
+
+{% block extra_js %}
+
+<script src="{% static 'tasks/js/profile.js' %}"></script>
+
+{% endblock %}

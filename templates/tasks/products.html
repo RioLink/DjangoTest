@@ -1,0 +1,17 @@
+{% extends "tasks/base.html" %}
+
+{% block title %}
+Products
+{% endblock %}
+
+{% block content %}
+
+<h1>Наші товари</h1>
+
+{% for product in products %}
+
+{% include "tasks/card.html" %}
+
+{% endfor %}
+
+{% endblock %}

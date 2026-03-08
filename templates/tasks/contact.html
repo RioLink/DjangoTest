@@ -1,0 +1,20 @@
+{% extends "tasks/base.html" %}
+{% load static %}
+
+{% block title %}
+Contacts
+{% endblock %}
+
+{% block content %}
+
+<h1>Контакти</h1>
+
+<p>Зв'яжіться з нами.</p>
+
+{% endblock %}
+
+{% block extra_js %}
+
+<script src="{% static 'tasks/js/contact.js' %}"></script>
+
+{% endblock %}
